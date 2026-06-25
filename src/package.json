@@ -1,0 +1,12 @@
+{
+  "name": "confidence-band-router-reference",
+  "version": "1.0.0",
+  "description": "Clean-room illustrative reference implementation of per-action-type confidence bands (defensive publication).",
+  "type": "commonjs",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "start": "node example.js",
+    "selfcheck": "node example.js"
+  }
+}

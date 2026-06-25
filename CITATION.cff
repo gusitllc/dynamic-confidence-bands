@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Dynamic Confidence Bands per Action Type: A Technical Defensive Publication"
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+date-released: "2026-06-25"
+version: "1.0"
+license: AGPL-3.0-or-later
+abstract: >-
+  A defensive publication describing a method for adaptive AI-agent autonomy in
+  which each action type (e.g. email, chat, task, tool-call, delegation)
+  maintains an independent confidence band consisting of a lower and upper
+  bound. On completion of each action, an outcome is recorded and the band is
+  recomputed without human intervention as a function of a sliding window of
+  recent outcomes, tightening when failures rise and loosening as successes
+  accumulate. A subsequent action is routed by a trichotomy: auto-execute when
+  its confidence exceeds the upper bound, require human review when below the
+  lower bound, and escalate otherwise. The disclosure includes system
+  architecture, detailed mechanics, a data model, an enabling reference
+  implementation, a worked example, security and failure-mode analysis,
+  standards alignment, an evaluation methodology, and enumerated novelty claims.
+  Published to establish public, dated prior art.
+keywords:
+  - defensive publication
+  - prior art
+  - AI agents
+  - adaptive autonomy
+  - confidence calibration
+  - human-in-the-loop
+  - agent safety
+repository-code: "https://github.com/gusit/dynamic-confidence-bands"

@@ -1,0 +1,15 @@
+{
+  "name": "dynamic-confidence-bands",
+  "description": "Defensive publication: per-action-type confidence bands with rolling recalibration and an auto/escalate/review routing trichotomy for AI agents.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "adaptive-autonomy",
+    "human-in-the-loop",
+    "confidence-calibration",
+    "agent-safety"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

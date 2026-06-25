@@ -1,0 +1,38 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Lockfiles (this repo has no third-party deps)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Coverage / test output
+coverage/
+.nyc_output/
+*.lcov
+
+# Build artifacts
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Environment / secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
